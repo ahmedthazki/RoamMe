@@ -1,0 +1,60 @@
+
+name: roam_me
+description: "Smart Travel Companion and Tourism Application for Sri Lanka"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Images
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.1
+
+  # State Management
+  flutter_riverpod: ^3.5.0
+
+  # API Integration
+  dio: ^5.11.1
+
+  # Real-time Communication
+  socket_io_client: ^3.1.2
+
+  # Local Database
+  sqflite: ^2.4.7
+  path: ^1.9.1
+
+  # Local Storage
+  shared_preferences: ^2.5.6
+  flutter_secure_storage: ^11.2.0
+
+  # Navigation
+  go_router: ^18.1.5
+
+  # Utilities
+  url_launcher: ^6.3.2
+  uuid: ^4.6.0
+  intl: ^0.20.3
+  connectivity_plus: ^7.3.2
+  path_provider: ^2.1.6
+  flutter_local_notifications: ^23.0.4
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Onboarding Images
+  assets:
+    - assets/images/onboarding/
