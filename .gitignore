@@ -117,3 +117,57 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+backend/node_modules/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Android
+.gradle/
+**/local.properties
+**/key.properties
+*.jks
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+
+# Build and backup files
+build/
+.dart_tool/
+.idea/
+*.zip
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node.js backend
+backend/node_modules/
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build and generated files
+build/
+.dart_tool/
