@@ -171,3 +171,7 @@ node_modules/
 # Build and generated files
 build/
 .dart_tool/
+
+# Backend secrets and dependencies
+backend/.env
+backend/node_modules/
